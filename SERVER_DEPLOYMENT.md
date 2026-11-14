@@ -33,8 +33,10 @@ python -m pip install -e .
 These core files record directly used working versions. They are not full
 lockfiles or a claim of Linux GPU validation. Original upstream requirements
 reflect older environments. FashionDPO retains its separate
-`FashionDPO-main/fashiondpo_environment.yml`; its shared DSP integration has
-not been verified. Do not install all backbone environments together.
+`FashionDPO-main/fashiondpo_environment.yml`. Its current online efficiency
+adapter and native runtime checks are documented in
+[scripts/MELUXINA_FASHIONDPO_EFFICIENCY.md](scripts/MELUXINA_FASHIONDPO_EFFICIENCY.md);
+the adapter reconstructs sampling integration missing from the upstream release. Do not install all backbone environments together.
 
 ## External assets
 
@@ -120,3 +122,16 @@ before these commands. DualFashion's Windows image paths are resolved against
 their relocated task directory. Evaluation never generates diffusion images.
 The evaluation guide documents partial caches, resume, and all Excel tables:
 [OFFLINE_FITB_POOL_METRICS.md](fashion_psp/evaluation/OFFLINE_FITB_POOL_METRICS.md).
+
+## MeluXina streaming and online benchmarks
+
+The current image-free streaming collectors, sparse-step schedules, online
+BoN/PSP/DSP benchmarks, OOM retries, and Excel exporters are linked from
+[README.md](README.md#streaming-metrics-and-online-efficiency).
+Use those workflows for numerical-only runs; the image-cache examples above
+remain the offline collection path.
+
+The site launchers record paths under /home/users/u105014 and
+/project/home/p201573, plus historical Slurm job IDs. Adapt paths, environment
+locations, and allocation IDs for a new deployment. Model and evaluation weights,
+dataset files, and existing result databases must be supplied separately.

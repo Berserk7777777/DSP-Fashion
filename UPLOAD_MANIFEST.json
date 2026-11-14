@@ -190,8 +190,8 @@
     },
     {
       "path": "DiFashion-main/tools/run_native_fitb_three_rewards.ps1",
-      "bytes": 1343,
-      "sha256": "94d36eac781f5fb01aec253a7de70ba42f65c410235811d47281b09e29a4c3fa"
+      "bytes": 1383,
+      "sha256": "5e4caf5d6584226cd9bcbd3f8f1ffadb323003219e696136963579b742f4f7bd"
     },
     {
       "path": "DiFashion-main/tools/summarize_fitb_personal_regret_native.py",
@@ -305,33 +305,33 @@
     },
     {
       "path": "DualFashion-main/run_bon36_ifashion.ps1",
-      "bytes": 2128,
-      "sha256": "65546c1e421bb06fa7278456bdb34a95b1b3e5f099efe855feca1db9e22a3b9e"
+      "bytes": 2192,
+      "sha256": "ac3d58b47faf57f85afec0a5778b410fb664563100450046690262ad7c90cc74"
     },
     {
       "path": "DualFashion-main/run_evaluate_pfitb_ifashion.ps1",
-      "bytes": 1138,
-      "sha256": "c07d673e9e6e10bc23e2371b93dde7198acc78686d779d6747b2abd63f4c08fb"
+      "bytes": 1172,
+      "sha256": "f8156c7b837fe4efb4f8b4f2b4d25e4f3b0df78198916925ed63f7d089c5c7ba"
     },
     {
       "path": "DualFashion-main/run_ifashion_fitb_comp.ps1",
-      "bytes": 6096,
-      "sha256": "7ca510622e7c35a68b209ef3eabddec084d86f247f73dfdfd84d01ea3b85eb23"
+      "bytes": 6276,
+      "sha256": "8c435eb50486198ddfae7f956388a3a7dc2b1bbe3cddfb0989084b13724840a6"
     },
     {
       "path": "DualFashion-main/run_ifashion_fitb_comp_eval.ps1",
-      "bytes": 3802,
-      "sha256": "7f29c5ab1d4368d6916e44c0102aacdacc3c41a96c5ef767ba51ac3adbba6d84"
+      "bytes": 3918,
+      "sha256": "11b579bbff5f3b049194128163d4cd06863efec480e0d3c85326acd34320f825"
     },
     {
       "path": "DualFashion-main/run_ifashion_fitb_offline_cache.ps1",
-      "bytes": 1803,
-      "sha256": "cc2d844599381648948bbca41cbd7fd193fa8faa675b6359d496fd2ada42b1b3"
+      "bytes": 1862,
+      "sha256": "75dd194da074d9db47ce463ef6c38379bf6ed792aa4e0cef517fe5f46bdd3d8a"
     },
     {
       "path": "DualFashion-main/run_ifashion_fitb_timestep200_cache.ps1",
-      "bytes": 1830,
-      "sha256": "1a66e491f97bd262471331440387675dc9871b3fe1a97a080a687f14b0a38618"
+      "bytes": 1890,
+      "sha256": "33a4e0e434ab09dd2790b57deac8e3693c4cf99eb19bbd772741bc466a585ed0"
     },
     {
       "path": "DualFashion-main/run_ifashion_gor_greedy_personal.py",
@@ -350,13 +350,13 @@
     },
     {
       "path": "DualFashion-main/run_pfitb_reproduction_ifashion.ps1",
-      "bytes": 1666,
-      "sha256": "42e3ffd322e87b73e0ba7b8847309a12e0c2e8527b7f737706cc513f851d5395"
+      "bytes": 1718,
+      "sha256": "24c5ea4827cdb87b8711c2a5a03c931782f88bfc00aa959750983b49f23cc86e"
     },
     {
       "path": "DualFashion-main/run_psp_ifashion_smoke.ps1",
-      "bytes": 1771,
-      "sha256": "db64c5f8b4ca32cb40c52957c473c6e89ba41b086e74621fb710d7855087397c"
+      "bytes": 1825,
+      "sha256": "4caacdc72da1549db1755f5315774737e47fcb3a7d053d125e7db84bfc706685"
     },
     {
       "path": "DualFashion-main/run_psp_ifashion_smoke.py",
@@ -530,13 +530,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 3006,
-      "sha256": "0b7e035e65b5615e6080d608acbd3f0772c82347509e7a70bdb55765d0bbcd71"
+      "bytes": 4952,
+      "sha256": "fca79f6923d4ccc66d48a4c319459af5be2b438a38ff49ec09d87f3d0a1af3fe"
     },
     {
       "path": "SERVER_DEPLOYMENT.md",
-      "bytes": 5297,
-      "sha256": "17696e2bd511ab610570b0ebe1b10f16acaba437d59a0ae1ab95d844579e5cca"
+      "bytes": 6166,
+      "sha256": "bba52b88b2ffd91c515cf3f811f40d7a01b85a84b64ef1759d408dc31b930f11"
     },
     {
       "path": "environments/difashion-core.txt",
@@ -824,14 +824,69 @@
       "sha256": "c0d3230db35c1341b1a7449b7577c167361c67f74788a413ded688be5ef437f1"
     },
     {
+      "path": "fashion_psp/benchmarks/benchmark_difashion_extra_bon.py",
+      "bytes": 5497,
+      "sha256": "d368a3fe26d289a0cbb41ba6d0f79c4e351c94392475ad8e1b53d43f05e06424"
+    },
+    {
+      "path": "fashion_psp/benchmarks/benchmark_difashion_extra_bon_sharded.py",
+      "bytes": 1419,
+      "sha256": "57060ffe26ae77004bf51bd30cbd700890b603b3d919a890d1f961902d652138"
+    },
+    {
+      "path": "fashion_psp/benchmarks/benchmark_difashion_online_efficiency.py",
+      "bytes": 21005,
+      "sha256": "4a8d1a509702d16f5a474f9365ca1c3872b9c710c18eca57d9180144c89564ca"
+    },
+    {
+      "path": "fashion_psp/benchmarks/benchmark_dualfashion_online_efficiency.py",
+      "bytes": 23210,
+      "sha256": "7046aa9c191641c47f57a720af2fd2ecba7c9ddc71b4686ecab52b3ad29f7900"
+    },
+    {
       "path": "fashion_psp/benchmarks/benchmark_dualfashion_parallel_search.py",
       "bytes": 22033,
       "sha256": "212f4f39b27105d585b2273afddab11f90a569c53094831c8786bdfc224bbde1"
     },
     {
+      "path": "fashion_psp/benchmarks/benchmark_fashiondpo_online_efficiency.py",
+      "bytes": 13009,
+      "sha256": "b412e52ed0ce3aafc2fd0997e809c845c26e9e00ddfe60ce42a7fbd99f097fca"
+    },
+    {
+      "path": "fashion_psp/benchmarks/dualfashion_efficiency_policy.py",
+      "bytes": 1296,
+      "sha256": "49e4c2568f2d6e7a2e5d6d9a094b5a5eb74391e5cbdf031a538f98673e2c7ad4"
+    },
+    {
+      "path": "fashion_psp/benchmarks/fashiondpo_ddim.py",
+      "bytes": 16137,
+      "sha256": "1a127cfa226c3f5648cc3ea7aef3fdc4a95df26588d42b27b71db66fcf5ff11f"
+    },
+    {
       "path": "fashion_psp/benchmarks/run_dualfashion_parallel_search.ps1",
-      "bytes": 1297,
-      "sha256": "bce242e257ff61ef6c83020a7d6991024814285517b677a336c6572fdc3c0986"
+      "bytes": 1330,
+      "sha256": "a06a2ceb67e11d76b561eed1fcf08872df8dfbf5833503533daeeae3b238297c"
+    },
+    {
+      "path": "fashion_psp/benchmarks/test_difashion_extra_bon.py",
+      "bytes": 2189,
+      "sha256": "efd333d0c298ec1982cfff4a0c17933a9d7962df5e81ac37256edb20839343a8"
+    },
+    {
+      "path": "fashion_psp/benchmarks/test_difashion_online_efficiency.py",
+      "bytes": 2432,
+      "sha256": "73b9b6da59685b6e58adbb515d0acb1ef9062180a73c14037c91e5a41df74026"
+    },
+    {
+      "path": "fashion_psp/benchmarks/test_dualfashion_online_efficiency.py",
+      "bytes": 3311,
+      "sha256": "e135999046651886fb56ae77806007e67a0ee403111696ff2923780d270c346f"
+    },
+    {
+      "path": "fashion_psp/benchmarks/test_fashiondpo_online_efficiency.py",
+      "bytes": 3365,
+      "sha256": "81bdad4fc28c83105e9862a442fa71526803a75ff416b7fa65de2a789ea47373"
     },
     {
       "path": "fashion_psp/conditioning/__init__.py",
@@ -1045,73 +1100,73 @@
     },
     {
       "path": "fashion_psp/evaluation/run_difashion_fitb_offline_pool_metrics.ps1",
-      "bytes": 1665,
-      "sha256": "b50afe6abd3482a4e76604e188d040aa3b1914a817b9f11fe2ceb032339faff5"
+      "bytes": 1701,
+      "sha256": "b1548e0d75e2cbb96b4524f5ad8b87df3dcfb5eaf0b94f170bbc4887018ba68f"
     },
     {
       "path": "fashion_psp/evaluation/run_dualfashion_fitb_comp_native_metrics.ps1",
-      "bytes": 5088,
-      "sha256": "8c8b84a5e8e8584498210f6e475d5bf1dc0e47760810f3ce8d214c8b4de81004"
+      "bytes": 5187,
+      "sha256": "4f4aeee20fdb3594ae3c8a6d61512644c11d4284d7e4bf0cd7b336c8ff0de0a6"
     },
     {
       "path": "fashion_psp/evaluation/run_dualfashion_fitb_grid_search_16seed.ps1",
-      "bytes": 1358,
-      "sha256": "f71304b741d5aed23a0061c9cc0bba21c6e21da23ed7ebc0efc974b9a70bf459"
+      "bytes": 1384,
+      "sha256": "ddd2b293e2904a7fa0ed9b36eb8af57c35df55dbbb53c256cb32dd7f70fc0023"
     },
     {
       "path": "fashion_psp/evaluation/run_dualfashion_fitb_offline_pool_metrics.ps1",
-      "bytes": 1681,
-      "sha256": "235689c6f68086b3f84664c2179766c9b46c7f651d644a35ee1c849db0e7de43"
+      "bytes": 1717,
+      "sha256": "2bd4d2615157dca7f4ae495c88affe39d489ad3bd040092eacf83bdabc013579"
     },
     {
       "path": "fashion_psp/evaluation/run_dualfashion_fitb_pcar.ps1",
-      "bytes": 4125,
-      "sha256": "340708fd0c94594aed2e05d29bbdf6618e95471ffedd1eda5177da6b17aec617"
+      "bytes": 4218,
+      "sha256": "1753abc455de64f7b8bdc6bae4cb4a78918b005c3704ea82d6c6465bf8137222"
     },
     {
       "path": "fashion_psp/evaluation/run_dualfashion_fitb_terminal_regret.ps1",
-      "bytes": 1470,
-      "sha256": "95ef33767af5a00753b4db5b5c1b87588ca1a56cea42e1b5880a792da9820e12"
+      "bytes": 1506,
+      "sha256": "48f1a161e28519d9157ca0c7ec72f402218ba4023ac1c69c3289ef95f84e57a7"
     },
     {
       "path": "fashion_psp/evaluation/run_dualfashion_fitb_timestep200_personal.ps1",
-      "bytes": 1501,
-      "sha256": "3cf4ae0b04ff5b442ef376c978651ee92c501057d8f28f79a9a3dd446031d913"
+      "bytes": 1540,
+      "sha256": "836b64e96211c556c0c4a06a97ccf7ecffca68e9413c50d6828236264dfaf052"
     },
     {
       "path": "fashion_psp/evaluation/run_dualfashion_gor_cross_validation.ps1",
-      "bytes": 1995,
-      "sha256": "308c634f0b36c9b398d9e82702545e7c650b5a94c7cb1b3ff7dbd5f9bf2321e0"
+      "bytes": 2045,
+      "sha256": "664e0f0a89dea59369076641b7607e16bd7243480caee1c03e959661f9df1b1e"
     },
     {
       "path": "fashion_psp/evaluation/run_dualfashion_gor_greedy_evaluation.ps1",
-      "bytes": 1376,
-      "sha256": "0acf06c8436e3fdb937005c4ec9e4650cf04d5dd21ca21250d03a9d88c869ebd"
+      "bytes": 1411,
+      "sha256": "2b4f9747132466b27d002341af30801c84a5f406498cba6a30d8b84c9af10097"
     },
     {
       "path": "fashion_psp/evaluation/run_dualfashion_gor_greedy_native_metrics.ps1",
-      "bytes": 1508,
-      "sha256": "9b1d2b9db64917950f25eb2fc1e6bf4d40f71152c454d4a9545263168b6b987b"
+      "bytes": 1552,
+      "sha256": "1c2644881d9a685d8c85fd90fc6912c052d4e9c773a862fe03d497279370b7b3"
     },
     {
       "path": "fashion_psp/evaluation/run_dualfashion_gor_greedy_personal.ps1",
-      "bytes": 2116,
-      "sha256": "f2d6c61009e73f04ed77c45c0d7b333581aff5086b3c93044f99a6346df8fdd8"
+      "bytes": 2168,
+      "sha256": "4363950e319567edcf4df064c7c0733ae2b3931be25b852f326fb2d9bcda137a"
     },
     {
       "path": "fashion_psp/evaluation/run_dualfashion_gor_six_seed_native_metrics.ps1",
-      "bytes": 1505,
-      "sha256": "dc6c35eb153cd54a8dcb38ceee64934a3b831424abe8bcc7e5b79dd1d6b50ff9"
+      "bytes": 1541,
+      "sha256": "63cf4254a991b680e47ef179cf13018344aad58cd117137d6c57e1351a2b7e42"
     },
     {
       "path": "fashion_psp/evaluation/run_dualfashion_gor_trajectory_native_metrics.ps1",
-      "bytes": 1368,
-      "sha256": "94849a06309215fb5a70d39d01b18ec3bf47bf707bcf31865418dc2fc941bd0d"
+      "bytes": 1404,
+      "sha256": "fec49c6bbb01f4512abcfcd50033c6da1060e7db6bb70a342532b67923f702e1"
     },
     {
       "path": "fashion_psp/evaluation/run_dualfashion_state_risk_dp.ps1",
-      "bytes": 2312,
-      "sha256": "0a5d46716e3be01e21d703c0b35976e433a0beeac92e258f351559bc7d9fb5ae"
+      "bytes": 2355,
+      "sha256": "c9c528951575a6d3885a789289e08b2ad20f265c5a2d0d37e3fb7980a45dc439"
     },
     {
       "path": "fashion_psp/evaluation/score_dualfashion_fitb_cache_rewards.py",
@@ -1200,8 +1255,8 @@
     },
     {
       "path": "fashion_psp/experiments/PERSONAL_RESEARCH_PROTOCOL.md",
-      "bytes": 9008,
-      "sha256": "f8c7abf6aa21fb5d075402b35c43f639f006ddcfba1242b9749d2d0be7c086ed"
+      "bytes": 8951,
+      "sha256": "3fc643df9f135831dcae56604f7dbc1805d0cd3905a9f7ac49e6f68006b04291"
     },
     {
       "path": "fashion_psp/experiments/README.md",
@@ -1232,6 +1287,11 @@
       "path": "fashion_psp/experiments/diagnose_personal_test_difficulty.py",
       "bytes": 12605,
       "sha256": "6502cdc5915ffed6a74ca71d59b04bdffca96c41f821488b74d3a1843d1881bb"
+    },
+    {
+      "path": "fashion_psp/experiments/dualfashion_stream_schedule.py",
+      "bytes": 742,
+      "sha256": "6f5e0628771e1a00172e2fa07d23de477c0346aa2846f87d5dbab36ddf031d0c"
     },
     {
       "path": "fashion_psp/experiments/evaluate_preference_image_alignment.py",
@@ -1285,8 +1345,8 @@
     },
     {
       "path": "fashion_psp/experiments/run_difashion_fitb_16seed_offline_cache.ps1",
-      "bytes": 2852,
-      "sha256": "ddcdee9fd8aea52277b29b5123cb8b9a4083568aaf6e0efc3cdb86fbd22edcdc"
+      "bytes": 2902,
+      "sha256": "4e5001a0fa38e2e6fddeca6a2b5fc82219ee6c5de36ac0a62247389266090489"
     },
     {
       "path": "fashion_psp/experiments/run_difashion_fitb_16seed_offline_cache.py",
@@ -1304,14 +1364,24 @@
       "sha256": "1c6e9c53621b6847b6b23ead03044d59af00b812dff4823a6487518bdf4d0e3f"
     },
     {
+      "path": "fashion_psp/experiments/run_difashion_stream_metrics.py",
+      "bytes": 21737,
+      "sha256": "6737b8618610b92868a9cef247387b50ce647931ad39581a6000f7db789d3bd6"
+    },
+    {
+      "path": "fashion_psp/experiments/run_difashion_stream_sparse_metrics.py",
+      "bytes": 12537,
+      "sha256": "2e61651a8ee44efdadafa15af4856ea61d82d0c078608cf9a3dff00eff8cd912"
+    },
+    {
       "path": "fashion_psp/experiments/run_dualfashion_fitb_16seed_offline_cache.ps1",
-      "bytes": 4563,
-      "sha256": "a9e56be534f81e1854593fdc51c269e905140732f7eef08913d9605a94db553c"
+      "bytes": 4649,
+      "sha256": "8c5834201bbdcff807ba89a2bda7cf6cf122a7fa360046ca7d668c210590a250"
     },
     {
       "path": "fashion_psp/experiments/run_dualfashion_fitb_adaptive_personal.ps1",
-      "bytes": 1680,
-      "sha256": "c2131449ddab0ba35f4a0d360a27ff1411a7f801be92fcc7c2e8b359b8fd5132"
+      "bytes": 1722,
+      "sha256": "9002023de180c70858f9aa46380ab6442767254be7147c70ae2a791e5cce5d65"
     },
     {
       "path": "fashion_psp/experiments/run_dualfashion_fitb_adaptive_personal.py",
@@ -1335,8 +1405,8 @@
     },
     {
       "path": "fashion_psp/experiments/run_dualfashion_fitb_rewrite.ps1",
-      "bytes": 1721,
-      "sha256": "323e3484dbfc6f71ed02c3c0bb453b8fd8d690a959680344858644bf076697de"
+      "bytes": 1759,
+      "sha256": "865462ddb0bf5a8481e98a27fdb16f387ae666bec3b44d398d47a18c3d7fef03"
     },
     {
       "path": "fashion_psp/experiments/run_dualfashion_fitb_rewrite.py",
@@ -1345,8 +1415,8 @@
     },
     {
       "path": "fashion_psp/experiments/run_dualfashion_fitb_six_seed_7_21.ps1",
-      "bytes": 1633,
-      "sha256": "b376b5ea201b809bf4194658c41faf99e624c261514cad0d4c0411451ffb9307"
+      "bytes": 1673,
+      "sha256": "171ae42e17209baccb1672e35b36ab4764c078ba900f4bccf263593a0bc6b5ea"
     },
     {
       "path": "fashion_psp/experiments/run_dualfashion_fitb_six_seed_7_21.py",
@@ -1355,8 +1425,8 @@
     },
     {
       "path": "fashion_psp/experiments/run_dualfashion_fitb_sparse_personal.ps1",
-      "bytes": 1658,
-      "sha256": "a3a4616046c4ef732e95597cbf83a5810e742e2d5b6104f658fd6941f9877384"
+      "bytes": 1700,
+      "sha256": "31b7535f3527bed23ea45095a3319558d6067bf9fcdb2177d21ca5a5cb300b1c"
     },
     {
       "path": "fashion_psp/experiments/run_dualfashion_fitb_sparse_personal.py",
@@ -1365,8 +1435,8 @@
     },
     {
       "path": "fashion_psp/experiments/run_dualfashion_fitb_state_dp.ps1",
-      "bytes": 1611,
-      "sha256": "c15627d9ee58ca9d73a97d16a564c6d19b599683a4dbfd5eeec9f02a0bdda9c9"
+      "bytes": 1653,
+      "sha256": "73e44b786b5ae294270c1ac9618ca1cc7e64d7404702076ef4542c5cca2f7734"
     },
     {
       "path": "fashion_psp/experiments/run_dualfashion_fitb_state_dp.py",
@@ -1375,13 +1445,18 @@
     },
     {
       "path": "fashion_psp/experiments/run_dualfashion_gor_six_seed_7_21.ps1",
-      "bytes": 2260,
-      "sha256": "1ca0cfb4db75c868c8b29ed79476daaf2307d2d2ae96ad9841d7f65e94c83e59"
+      "bytes": 2304,
+      "sha256": "d03eadab3da1b1382c681850e1b91e02716771b26c234d706860630ae17f14da"
+    },
+    {
+      "path": "fashion_psp/experiments/run_dualfashion_stream_metrics.py",
+      "bytes": 19785,
+      "sha256": "98819d2cf679baf598aa4ecb0a4264b47b57969929ec6bc4d38842005bbac1cd"
     },
     {
       "path": "fashion_psp/experiments/run_dualfashion_terminal_personal.ps1",
-      "bytes": 2492,
-      "sha256": "ad39ef1e08ab126aa092c8a03b63f9a95af945c401985d1b457ee90c03fd66af"
+      "bytes": 2547,
+      "sha256": "f2126d31a25b4361a62b6fc4ee661566826c5cc7e29a408823f2850e483f738e"
     },
     {
       "path": "fashion_psp/experiments/search_adaptive_personal_development.py",
@@ -1392,6 +1467,11 @@
       "path": "fashion_psp/experiments/search_sparse_personal.py",
       "bytes": 16643,
       "sha256": "71ced6f70ce986bd33f66b8178afd23a4799fc4728b959c021a37405e50b0498"
+    },
+    {
+      "path": "fashion_psp/experiments/stream_metric_schedule.py",
+      "bytes": 3554,
+      "sha256": "171a7e4f6837705d57dee95eeb6dd6e06dd1bdd37ac3ffe3b088811c0d27b34c"
     },
     {
       "path": "fashion_psp/experiments/terminal_personal_README.md",
@@ -1419,6 +1499,16 @@
       "sha256": "54cb54bff1364b64b3c0826e7c00e09f40113d7c20d168cf7058e1d234c25585"
     },
     {
+      "path": "fashion_psp/experiments/test_difashion_stream_metrics.py",
+      "bytes": 4707,
+      "sha256": "5498f019ba5e291bf5f9861149d7ec59eb98b80a9233de051e5635889b69f994"
+    },
+    {
+      "path": "fashion_psp/experiments/test_difashion_stream_sparse_metrics.py",
+      "bytes": 4525,
+      "sha256": "a9f944153a6d5ec53fc8c0d8db4cdc50153dcf953c472960b2348a43a41dd10c"
+    },
+    {
       "path": "fashion_psp/experiments/test_dual_budget_feasibility.py",
       "bytes": 2222,
       "sha256": "7f222ec02db8c8002a92865487a2442935312825a5a8dc41f47bcecbe1a3a872"
@@ -1437,6 +1527,11 @@
       "path": "fashion_psp/experiments/test_dualfashion_fitb_state_dp.py",
       "bytes": 2805,
       "sha256": "fe017f5607cb9f632b58f554e9364f303ba874898842af700d086fdc1249cd46"
+    },
+    {
+      "path": "fashion_psp/experiments/test_dualfashion_stream_metrics.py",
+      "bytes": 5636,
+      "sha256": "e1c838225965e681cf29636a207b19278b07e6a157a00198ff7e4c8e25113eed"
     },
     {
       "path": "fashion_psp/experiments/test_fully_adaptive_psp.py",
@@ -1564,14 +1659,299 @@
       "sha256": "bf2b38797dab1dede54db29625d42f829b7025685a68769549df4ef16b539fa3"
     },
     {
+      "path": "scripts/MELUXINA_DIFASHION_OOM_REPAIR.md",
+      "bytes": 3294,
+      "sha256": "79517cafe1c6c11f27e606c22996b3bcf49765bc5980769a01c685de8e4d0f2a"
+    },
+    {
+      "path": "scripts/MELUXINA_DUALFASHION_EFFICIENCY.md",
+      "bytes": 5510,
+      "sha256": "0d119774af963a76f5e2ea7e324c613fa74ab9849f9550d709f3487c28f8c11f"
+    },
+    {
+      "path": "scripts/MELUXINA_DUALFASHION_STREAM.md",
+      "bytes": 7899,
+      "sha256": "727c33306519520eb07446c99dd8d8a4cf232304615d6a959a1d1e0f5176a756"
+    },
+    {
+      "path": "scripts/MELUXINA_EXTRA_BON.md",
+      "bytes": 4749,
+      "sha256": "b33c273d61fe6f6f9287d77a3b5249d295ff24257b5517bbbab13dfefaef12c2"
+    },
+    {
+      "path": "scripts/MELUXINA_FASHIONDPO_EFFICIENCY.md",
+      "bytes": 7915,
+      "sha256": "332a48b7bc3f0ce0930d3041cf62d204f803bf7c62f465e0f5743195df261757"
+    },
+    {
+      "path": "scripts/MELUXINA_ONLINE_EFFICIENCY.md",
+      "bytes": 4328,
+      "sha256": "c9fdb7b1857e71ebc6837b0ac09b709a13ddb82bd279d19fa90d9daadae33d57"
+    },
+    {
+      "path": "scripts/MELUXINA_SPARSE_RESUBMIT.md",
+      "bytes": 3635,
+      "sha256": "2495e32c1e14f48b856cf87304a380d83f818261d8a8c982b88a68dcdc21b036"
+    },
+    {
+      "path": "scripts/MELUXINA_STREAM_METRICS.md",
+      "bytes": 9955,
+      "sha256": "f1f76ac4faa9c47aa70177fc1a9fdfafee772985e6c1f5913fe1cec5d474bbe8"
+    },
+    {
+      "path": "scripts/control_difashion_gor16_repair.py",
+      "bytes": 9157,
+      "sha256": "a534b7be64ce5b591f5a80d58a0305f5f41857a984c922202c3a66f0815154b7"
+    },
+    {
+      "path": "scripts/control_fashiondpo_efficiency.py",
+      "bytes": 3479,
+      "sha256": "b1d16c39985fd36e4d5e851b0bc7b7b9828dcd67eb154b8cd8379fd655ea0584"
+    },
+    {
+      "path": "scripts/dualfashion_stream_excel_layout.xlsx",
+      "bytes": 14111,
+      "sha256": "fe6fe55bc6dbd03785f3558e8c1365253505e79967d02c76d3ddcc3f2846450d"
+    },
+    {
+      "path": "scripts/export_difashion_stream_table.py",
+      "bytes": 8046,
+      "sha256": "747ee37b03fa3c851800b4fbb6a0d2af83d6ba0010240f86c0b8d97e827480ce"
+    },
+    {
+      "path": "scripts/export_difashion_supplement.py",
+      "bytes": 2567,
+      "sha256": "23f54a8c72a5a194dda6fea48df6322dfed398c10b59b889b3b249e332f2f2c6"
+    },
+    {
+      "path": "scripts/export_dualfashion_stream_table.py",
+      "bytes": 6313,
+      "sha256": "16c25bd56d85708b6d9a13cde9d014adb91631d3897b90e2146228603d243e66"
+    },
+    {
+      "path": "scripts/export_fashiondpo_efficiency_bundle.py",
+      "bytes": 4512,
+      "sha256": "e46fcf756366eee94d542d3d108c9f223186c66db8120dde042f783c12fd2842"
+    },
+    {
+      "path": "scripts/extract_dualfashion_checkpoint.py",
+      "bytes": 2414,
+      "sha256": "60248ce36dfb8a6a688e42c109d35f9f31e2b5453ba52f3abdfcc18e61c40584"
+    },
+    {
+      "path": "scripts/finalize_extra_bon_summaries.py",
+      "bytes": 2684,
+      "sha256": "edabdf404eff61c63e48ef30e482ed6fad31e4e7dd5ff40714bbf6b79409c19d"
+    },
+    {
+      "path": "scripts/launch_difashion_gor16_repair.py",
+      "bytes": 1576,
+      "sha256": "727b05f6144c77a96d41d6381a6e03353286397b4caf06348edb082bf290dcb1"
+    },
+    {
+      "path": "scripts/launch_dualfashion_efficiency.py",
+      "bytes": 1627,
+      "sha256": "93242c9d21e5e1219b669c51d6b945e4cc6a47423d12e003972c3dea39ddd6f7"
+    },
+    {
+      "path": "scripts/launch_dualfashion_excel_watch.py",
+      "bytes": 1614,
+      "sha256": "290e6e9858407ba09733f764898c8dc6cba11497686c889098ae4f750ea5d141"
+    },
+    {
+      "path": "scripts/launch_extra_bon.py",
+      "bytes": 2346,
+      "sha256": "f8c35705caf886cb907cb110159efd5dbef3fe60987a43f371fcea384bc710bd"
+    },
+    {
+      "path": "scripts/launch_fashiondpo_efficiency.py",
+      "bytes": 1955,
+      "sha256": "22add78fa2d1f447001de71c7e6ca3547b5003703ec08abf5129425768812d7d"
+    },
+    {
+      "path": "scripts/meluxina_difashion_gor16_repair_worker.sh",
+      "bytes": 1495,
+      "sha256": "2c7ce61dcc92abc39a560e50b92023ad1769f6b5a0f8e726841b1a220559f134"
+    },
+    {
+      "path": "scripts/meluxina_dualfashion_efficiency_control.sh",
+      "bytes": 2608,
+      "sha256": "062d5ccd69d754340506a78dae3eef017e2884ca86eb70012454d0b5412f9645"
+    },
+    {
+      "path": "scripts/meluxina_dualfashion_efficiency_worker.sh",
+      "bytes": 2155,
+      "sha256": "1d267176d6fa6e9a1f47edb9bc08b60c075e414dbf67f165c6458e13be91b8e7"
+    },
+    {
+      "path": "scripts/meluxina_dualfashion_extract_start.sh",
+      "bytes": 348,
+      "sha256": "74df2ad0dd206fdfc05489427f1bb1e61c519a6687df1934541f653bc66e6815"
+    },
+    {
+      "path": "scripts/meluxina_dualfashion_stream_control.sh",
+      "bytes": 1524,
+      "sha256": "6b95dca779d41dd10c1e393982df3ce288c797c40e865cdd454de9249a969c5a"
+    },
+    {
+      "path": "scripts/meluxina_dualfashion_stream_worker.sh",
+      "bytes": 1409,
+      "sha256": "4cc1deb2558b4715f643a08efe07d6b6e5be4135debeb7ccb70bb730b5c69633"
+    },
+    {
+      "path": "scripts/meluxina_dualfashion_validated_start.sh",
+      "bytes": 297,
+      "sha256": "ba7b217cc40ac732b9607e1e480b635854b96229a494ef893928e1d26bfb8abe"
+    },
+    {
+      "path": "scripts/meluxina_dualfashion_wait_start.py",
+      "bytes": 1503,
+      "sha256": "1597124236377066f85b40bc32c0e66e8cd7923179ebe00ff7da55c2949ef57c"
+    },
+    {
+      "path": "scripts/meluxina_extra_bon_control.sh",
+      "bytes": 2224,
+      "sha256": "1bc318952c8e20a2c0eae9f8d5802ec906a3d8caf00761b1fef44576b5d61768"
+    },
+    {
+      "path": "scripts/meluxina_extra_bon_worker.sh",
+      "bytes": 4171,
+      "sha256": "a153b91f347235dc84025676b092f81a4478556acf9e74dd57c01820ef7058b3"
+    },
+    {
+      "path": "scripts/meluxina_fashiondpo_efficiency_worker.sh",
+      "bytes": 1917,
+      "sha256": "6c3b83b598c3c6131048b2b7862b6962ac4cd7a422a67ee168548c034fdf0a81"
+    },
+    {
+      "path": "scripts/meluxina_online_efficiency_control.sh",
+      "bytes": 2290,
+      "sha256": "649603a75726e40913d6035f0d751cde865a7988a94472a5e244a914d1fabb31"
+    },
+    {
+      "path": "scripts/meluxina_online_efficiency_resume.sh",
+      "bytes": 700,
+      "sha256": "c0d78eddf137f0f2bc93537363ec46c74dc90fa73fdcb42e22b0bb95b05ffeec"
+    },
+    {
+      "path": "scripts/meluxina_online_efficiency_worker.sh",
+      "bytes": 1136,
+      "sha256": "1dce165fd329cf66e609220feaf6760cf121be739abf893261ed13c59f305a1e"
+    },
+    {
+      "path": "scripts/meluxina_preflight.sbatch",
+      "bytes": 516,
+      "sha256": "b39055fbf153e5ad20ff789fd453ca82ef425655ef4b1c3729419ab7d7c31277"
+    },
+    {
+      "path": "scripts/meluxina_prepare_stream.py",
+      "bytes": 2405,
+      "sha256": "7bd4a0bcc42008c2b926058f2771165085dd14f12aa0d3221518a8f0c06715b9"
+    },
+    {
+      "path": "scripts/meluxina_prepare_stream.sbatch",
+      "bytes": 546,
+      "sha256": "6b23a0a0af085e24020b3fd698d417f9f9e6711fd08bc64882bd53185c0b0fea"
+    },
+    {
+      "path": "scripts/meluxina_stream.sbatch",
+      "bytes": 1003,
+      "sha256": "9584f1ec06a928996b907390e2d9b368e57f43253754f23dde179dd9241184d0"
+    },
+    {
+      "path": "scripts/meluxina_stream_export.sbatch",
+      "bytes": 727,
+      "sha256": "64a0802fb12f68d6bd5005d356db81332c8062e96948719bebf4bc1f77586768"
+    },
+    {
+      "path": "scripts/meluxina_stream_hold.py",
+      "bytes": 2048,
+      "sha256": "bb0df2c1e291a451a58bbf1274d104ac71a74b40c58b94a587432c50e1fe1157"
+    },
+    {
+      "path": "scripts/meluxina_stream_preflight.py",
+      "bytes": 2332,
+      "sha256": "0023ac779e5da4e2bcefbe549a1859c77ec20b407fa161f1d9dc092e1da0d7df"
+    },
+    {
+      "path": "scripts/meluxina_stream_sparse_resume.sh",
+      "bytes": 7125,
+      "sha256": "783c1d6e4fb0843bec32041105a529af40300b02629db3a3aaa589619aae6a6d"
+    },
+    {
+      "path": "scripts/meluxina_stream_worker.sh",
+      "bytes": 1582,
+      "sha256": "ed091e765add4bc747ee2f10728af7133dfcdb73b7b0b203abc5297761cff5e8"
+    },
+    {
       "path": "scripts/prepare_github_upload.py",
       "bytes": 6958,
       "sha256": "6eeff03b70eac9a2e825d7d258b87bc53f583a4c0d0d6b3a9d99026a9559ac2f"
     },
     {
+      "path": "scripts/profile_generation_flops.py",
+      "bytes": 5025,
+      "sha256": "0f3832e66c90d3aefc6673c12a5a7dd50b8e92ae78f2fe4c0fc9140561c6489a"
+    },
+    {
       "path": "scripts/publish_github.ps1",
-      "bytes": 7515,
-      "sha256": "da8a3bda133b4a7c539ede4ef060009ebb0d776b3e5b4318adf33c54a4dc0adc"
+      "bytes": 7638,
+      "sha256": "cca1bdba124758cdfcdb8b7cd845b641742a0c3fb71a96bd2e10a062f1b4c37e"
+    },
+    {
+      "path": "scripts/resume_dualfashion_quality_20261113.py",
+      "bytes": 3727,
+      "sha256": "0cbd70ea3bfa2a2e6f3e30cd06998ceafa57fd364d41530b133c63e6175852dd"
+    },
+    {
+      "path": "scripts/stream_metrics_excel.py",
+      "bytes": 7554,
+      "sha256": "6f7c50833c2a1f1333ed23faef217901b5b02d1404da35382701763f2166cde4"
+    },
+    {
+      "path": "scripts/summarize_dualfashion_efficiency.py",
+      "bytes": 1652,
+      "sha256": "aedf045ee2794b1d0293d84dee965a8be9fd96bceaeca1970537dd95dc1b1cb4"
+    },
+    {
+      "path": "scripts/summarize_fashiondpo_efficiency.py",
+      "bytes": 1528,
+      "sha256": "458ae1778caf21f8e3508710e02b7a20b5ac1efd05231fb648cd441360aaf17b"
+    },
+    {
+      "path": "scripts/summarize_online_efficiency.py",
+      "bytes": 2981,
+      "sha256": "8635d7984ffa32ca88c6be445399967892ac0f79daa67141ef7784e839e8d2bc"
+    },
+    {
+      "path": "scripts/validate_dualfashion_efficiency.py",
+      "bytes": 2225,
+      "sha256": "805d7c7a1830289bc0f0b4cf6b2f47f46102da61dbc28ff0775851acfa84ea42"
+    },
+    {
+      "path": "scripts/validate_extra_bon_smoke.py",
+      "bytes": 1389,
+      "sha256": "7711179d740428c77e49458a3a5ae1e5458fafa73b16115ba5cee8bc1714a4a4"
+    },
+    {
+      "path": "scripts/validate_fashiondpo_efficiency.py",
+      "bytes": 2738,
+      "sha256": "1e681234de5a9b56561f180aeb40af49bc6643843f275527d1e9a2f73f9bbd7c"
+    },
+    {
+      "path": "scripts/verify_dualfashion_checkpoint.py",
+      "bytes": 919,
+      "sha256": "081b25fcfa4fec03f27dff8ae12310a57af4e85a64dbf447d05b8d60bffcc86b"
+    },
+    {
+      "path": "scripts/watch_dualfashion_efficiency_summaries.py",
+      "bytes": 2664,
+      "sha256": "09780ad71d5efd52649438b6a15b15b9264aac0c1c8ea686864c56b94789e245"
+    },
+    {
+      "path": "scripts/watch_dualfashion_excel_export.py",
+      "bytes": 3979,
+      "sha256": "1fc9693e84b3119a3e5fc201e98187b61f76c8826194d5d681928ab3ddf25f69"
     }
   ]
 }

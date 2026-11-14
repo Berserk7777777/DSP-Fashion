@@ -47,6 +47,39 @@ Commands and tables:
 [OFFLINE_FITB_POOL_METRICS.md](fashion_psp/evaluation/OFFLINE_FITB_POOL_METRICS.md).
 Historical contracts: [fashion_psp/README.md](fashion_psp/README.md).
 
+## Streaming metrics and online efficiency
+
+The MeluXina workflows evaluate generated tensors in memory and save numerical
+metrics rather than images or latents. DiFashion uses exactly 50 actual PNDM
+calls; DualFashion uses 28 Transformer calls. Quality collection supports
+groups 0/1/2, BoN16 with base seed42, and a shared PSP32 pool with base seed2026,
+including sparse step evaluation for candidates17--32. SQLite completion ledgers
+support resume, and exporters preserve the candidate-level Excel layout.
+
+- [DiFashion streaming metrics](scripts/MELUXINA_STREAM_METRICS.md) and
+  [sparse resume](scripts/MELUXINA_SPARSE_RESUBMIT.md).
+- [DualFashion strict28 streaming metrics](scripts/MELUXINA_DUALFASHION_STREAM.md).
+- Online BoN/PSP/DSP efficiency at multipliers2/4/8/16:
+  [DiFashion](scripts/MELUXINA_ONLINE_EFFICIENCY.md),
+  [DualFashion](scripts/MELUXINA_DUALFASHION_EFFICIENCY.md), and
+  [FashionDPO default50 DDIM](scripts/MELUXINA_FASHIONDPO_EFFICIENCY.md).
+- Supplementary BoN3/6/12/24 measurements:
+  [protocol](scripts/MELUXINA_EXTRA_BON.md);
+  [DiFashion OOM repair](scripts/MELUXINA_DIFASHION_OOM_REPAIR.md).
+- Generation FLOPs profiling: scripts/profile_generation_flops.py.
+
+Efficiency measurements perform live batched inference and pruning, recording
+runtime and peak allocated/reserved GPU memory. Original OOM records and
+microbatch mitigation measurements remain separately identified. The FashionDPO
+adapter reconstructs the missing released sampling integration using its
+published U-Net and active LoRA; see its protocol for checks and limitations.
+
+MeluXina scripts and runbooks preserve the experiment's site paths and historical
+Slurm allocation IDs. Configure current paths and a valid allocation before
+launching a new run. Downloaded assets, environments, databases, measurement
+logs, and generated workbooks are provisioned separately; the small Excel layout
+template in scripts/ is required by the exporter.
+
 ## Evaluation boundaries
 
 Pruning uses only the current task's surviving candidates and reached reward
