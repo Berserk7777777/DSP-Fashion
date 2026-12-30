@@ -7,6 +7,32 @@ elimination until later denoising stages. The current DualFashion DSP-6 uses
 `6 -> 4 -> 2 -> 1` candidates at steps `7, 21, 28`, with 112 particle-denoising
 steps. This configuration has fixed pruning nodes; it is not adaptive pruning.
 
+## Motivation
+
+For a fixed user and outfit task, different random seeds can produce
+substantially different recommendations. A larger candidate pool increases the
+chance of finding an item that matches the user's preferences, but fully
+generating every candidate is expensive. Intermediate predictions can also be
+misleading because details such as texture, color, and silhouette may only
+become clear late in generation. The examples below show how DSP improves the
+selected recommendation for both DiFashion fill-in-the-blank (FITB) and
+DualFashion generative outfit recommendation (GOR).
+
+![Motivating examples for inference-time scaling in fashion recommendation](asset/motivation.png)
+
+## Method
+
+DSP reallocates a fixed inference budget across a larger initial seed pool. It
+starts `1.5n` trajectories, keeps the top `n` candidates at the first pruning
+point, keeps `n/2` at a later pruning point, and selects the final candidate by
+terminal reward. Delaying the second pruning decision gives the generated
+items more time to reveal preference-relevant visual details while preserving
+the trajectory of every surviving seed. In the standard schedule, the cuts are
+made at `T/4` and `3T/4`, which corresponds to the `6 -> 4 -> 2 -> 1`
+configuration used by the DualFashion DSP-6 setup above.
+
+![Delayed Seed Pruning method and computation allocation](asset/method.png)
+
 ## Projects
 
 ```text
